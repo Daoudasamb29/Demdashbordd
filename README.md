@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Jengu_Tech Dispatch — Tableau de bord VTC 🚕
 
-# Run and deploy your AI Studio app
+> Dispatch temps réel pour une flotte VTC à Dakar : attribution des courses aux chauffeurs en service, carte interactive et analytics.
 
-This contains everything you need to run your app locally.
+## ✨ Fonctionnalités
 
-View your app in AI Studio: https://ai.studio/apps/ede483f5-1f65-4cc4-ad32-8f3a458cc481
+- 🔐 Authentification (`LoginView`)
+- 🧭 **Sidebar** : navigation entre dashboard, courses, chauffeurs, analytics
+- 🚕 **Courses** : création (`CourseForm`), liste (`CourseList`), attribution à un chauffeur (`AssignmentModal`)
+- 👨‍✈️ **Chauffeurs** : liste des chauffeurs et de leur statut
+- 🗺️ **Carte live** des chauffeurs et courses (Leaflet)
+- 📊 **Analytics** : statistiques d'activité (`StatsBar`, `AnalyticsView`)
+- 🖥️ **Console d'événements** en temps réel
+- ⚡ Synchronisation Supabase (`supabaseService.ts`)
+- ▲ Configuration Vercel prête pour le déploiement
 
-## Run Locally
+## 🧱 Stack
 
-**Prerequisites:**  Node.js
+React · TypeScript · Vite · Tailwind CSS · Supabase · Leaflet · Motion · Lucide · Express
 
+## 🚀 Installation
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+git clone https://github.com/Daoudasamb29/Demdashbordd.git
+cd Demdashbordd
+npm install
+cp .env.example .env   # clés Supabase
+npm run dev            # http://localhost:3000
+npm run build          # build de production
+```
+
+## 📁 Structure
+
+```
+src/components/      → Dashboard, Courses, Drivers, LiveMap, Analytics, EventConsole…
+src/supabaseClient.ts → client Supabase
+src/supabaseService.ts → requêtes et synchronisation temps réel
+src/types.ts / initialData.ts → modèles et données initiales
+```
+
+## 👤 Auteur
+
+**Papa Daouda Samb** — [Portfolio](https://daoudasamb29.github.io/Portfolio/) · devosamb@gmail.com
